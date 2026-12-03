@@ -8,7 +8,7 @@
   },
   "homepage": "https://github.com/rushabhp-droid/labour#readme",
   "repository": "https://github.com/rushabhp-droid/labour",
-  "logo": "assets/logo.svg",
+  "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Delegate boilerplate implementation from my spec using labour-implement",
     "Stage changes and create a conventional commit using labour-commit",

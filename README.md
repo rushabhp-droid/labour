@@ -1,5 +1,7 @@
 # Labour (Low-Model Delegation Plugin)
 
+![Labour Logo](assets/logo.png)
+
 > **"Architect high, execute low"** — Save high-tier model tokens by delegating boilerplate implementation, test/lint repair loops, git commits, documentation, and release automation to Gemini Low (`flash_lite`/`flash`) or the OpenCode CLI.
 
 ---
@@ -135,7 +137,7 @@ labour/
 ├── plugin.json               # Antigravity plugin manifest
 ├── README.md                 # Plugin documentation
 ├── assets/
-│   └── logo.svg              # Plugin logo
+│   └── logo.png              # Plugin logo
 ├── rules/
 │   └── AGENTS.md             # Labour Delegation Policy rule
 ├── references/
